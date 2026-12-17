@@ -21,7 +21,7 @@
     "stripe": "^17.5.0"
   },
   "devDependencies": {
-    "eslint": "^8.57.0",
+    "eslint": "^10.17.0",
     "eslint-config-google": "^0.14.0"
   },
   "private": true
